@@ -7,13 +7,13 @@ Projeto de Business Intelligence e Data Warehouse para acompanhamento de **Efic�
 ```text
 painel-alavanca-produtividade/
 ├── sql/
-│   ├── dim_tempo.sql               # Extração explícita da DIM_TEMPO (sem SELECT *)
-│   ├── dim_geografia.sql           # Extração explícita da DIM_GEOGRAFIA (sem SELECT *)
+│   ├── dim_tempo.sql               # Extração explícita da DIM_TEMPO 
+│   ├── dim_geografia.sql           # Extração explícita da DIM_GEOGRAFIA 
 │   ├── ddl_dim_geografia_scd2.sql  # DDL SQL Server de referência para SCD Tipo 2
-│   ├── fato_eficacia.sql           # Extração explícita da FATO_EFICACIA (sem SELECT *)
-│   ├── fato_ineficacia.sql         # Extração explícita da FATO_INEFICACIA (sem SELECT *)
-│   ├── fato_geolocalizacao_90d.sql # Extração explícita dos últimos 90 dias (sem SELECT *)
-│   └── fato_pend.sql               # Extração explícita da FATO_PEND (sem SELECT *)
+│   ├── fato_eficacia.sql           # Extração explícita da FATO_EFICACIA 
+│   ├── fato_ineficacia.sql         # Extração explícita da FATO_INEFICACIA 
+│   ├── fato_geolocalizacao_90d.sql # Extração explícita dos últimos 90 dias 
+│   └── fato_pend.sql               # Extração explícita da FATO_PEND 
 ├── dax/
 │   └── medidas.dax                 # Medidas DAX do modelo (Eficácia, Ineficácia, Volumes e MoM)
 ├── docs/
