@@ -4,7 +4,7 @@ Esta documentação descreve a arquitetura dimensional (**Star Schema**), o diag
 
 ---
 
-## 1. Diagrama Entidade-Relacionamento (Mermaid — nativo no GitHub)
+## 1. Diagrama Entidade-Relacionamento 
 
 O modelo segue a arquitetura **Star Schema** (Esquema Estrela), com **2 dimensões** (`DIM_TEMPO`, `DIM_GEOGRAFIA`) e **4 tabelas fato** (`FATO_EFICACIA`, `FATO_INEFICACIA`, `FATO_GEOLOCALIZACAO`, `FATO_PEND`). As linhas pontilhadas representam relacionamentos **inativos** no Power BI (usados com `USERELATIONSHIP`).
 
