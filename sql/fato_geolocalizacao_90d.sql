@@ -1,0 +1,17 @@
+-- Extração da Base Calculada CO Digital - Geolocalização (últimos 90 dias)
+-- Destino no modelo Power BI: FATO_GEOLOCALIZACAO
+
+SELECT
+    AGENDAMENTO,
+    DATA,
+    MATRICULA_TECNICO,
+    [MOTIVO PENDÊNCIA],
+    PRODUTO,
+    SETOR,
+    STATUS,
+    TIPO_PENDENCIA,
+    TIPO_PENDENCIAMENTO,
+    TIPO_SERVICO,
+    TOTAL
+FROM MIS..BASE_CALCULADA_CO_DIGITAL_GEOLOCALIZACAO
+WHERE DATA >= GETDATE() - 90;

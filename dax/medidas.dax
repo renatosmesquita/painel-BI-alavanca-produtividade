@@ -1,0 +1,28 @@
+// =========================================================================
+// Medidas do Modelo: Painel Executivo - Alavanca Produtividade
+// Tabela de organização: MEDIDAS
+// =========================================================================
+
+Vol. Produção =
+SUM ( FATO_EFICACIA[DEN] )
+
+Vol. Eficácia =
+SUM ( FATO_EFICACIA[NUM] )
+
+% Eficácia =
+DIVIDE ( [Vol. Eficácia], [Vol. Produção], 0 )
+
+Vol. Ineficácia =
+SUM ( FATO_INEFICACIA[NUM] )
+
+% Ineficácia =
+DIVIDE ( [Vol. Ineficácia], SUM ( FATO_INEFICACIA[DEN] ), 0 )
+
+MesAnterior =
+CALCULATE (
+    [% Eficácia],
+    DATEADD ( DIM_TEMPO[DES_DATA], -1, MONTH )
+)
+
+Variacao % MoM =
+DIVIDE ( [% Eficácia] - [MesAnterior], [MesAnterior], 0 )
